@@ -1,13 +1,13 @@
 {
- "built_at": "2026-11-28 15:59 UTC",
+ "built_at": "2026-11-29 15:58 UTC",
  "files": {
   "fin_quarterly.csv": 1379,
   "fin_latest.csv": 1308,
   "zone_monthly.csv": 465,
   "zone_weather_normalized.csv": 460,
-  "zone_daily.csv": 14074,
+  "zone_daily.csv": 14079,
   "state_sales.csv": 558,
   "quality_checks.csv": 231,
-  "history.csv": 50
+  "history.csv": 60
  }
 }
