@@ -471,7 +471,7 @@ def about_page():
       <p>I started college at Wisconsin in data science and economics, then transferred to Berkeley, which takes about 40 out-of-state
       transfers a year. I study data science and applied math, and I am a project lead at Project Rishi, a 40-person group
       building an education center in rural India.</p>
-      <p>The projects on this site run every morning on their own. When I&rsquo;m not working on them I&rsquo;m usually at the gym.</p>
+      <p>The projects on this site run every morning on their own. When I&rsquo;m not working on them, I&rsquo;m usually hanging out with my dog, out for a run or a long drive, or at the gym now and then.</p>
       <p class="links"><a href="mailto:{PROFILE['email']}">{PROFILE['email']}</a><a href="{PROFILE['linkedin']}">LinkedIn</a></p>
     </div>
     <table class="prs"><caption>Personal records</caption>{prs}</table>
