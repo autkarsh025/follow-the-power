@@ -99,3 +99,13 @@ run_date,metric,value
 2026-12-04,hyperscaler_capex_yoy,107.6
 2026-12-04,nvda_revenue_b,96.22
 2026-12-04,sec_data_points,1381.0
+2026-12-05,AEP_normalized_12m_growth,9.49
+2026-12-05,CE_normalized_12m_growth,2.64
+2026-12-05,DOM_normalized_12m_growth,8.83
+2026-12-05,FWES_normalized_12m_growth,0.39
+2026-12-05,NCEN_normalized_12m_growth,4.4
+2026-12-05,grid_hours,339047.0
+2026-12-05,hyperscaler_capex_b,201.92
+2026-12-05,hyperscaler_capex_yoy,107.6
+2026-12-05,nvda_revenue_b,96.22
+2026-12-05,sec_data_points,1381.0
