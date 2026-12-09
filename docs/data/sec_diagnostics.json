@@ -940,10 +940,10 @@
  "DELL revenue": {
   "candidates": {
    "Revenues": {
-    "facts": 114,
+    "facts": 118,
     "first_end": "2019-02-01",
-    "last_end": "2026-07-31",
-    "last_filed": "2026-09-08"
+    "last_end": "2026-10-30",
+    "last_filed": "2026-12-08"
    },
    "RevenueFromContractWithCustomerExcludingAssessedTax": {},
    "SalesRevenueNet": {
@@ -957,28 +957,28 @@
   },
   "lookalikes": {
    "CostOfRevenue": {
-    "facts": 99,
+    "facts": 103,
     "first_end": "2019-02-01",
-    "last_end": "2026-07-31",
-    "last_filed": "2026-09-08"
+    "last_end": "2026-10-30",
+    "last_filed": "2026-12-08"
    },
    "SalesTypeLeaseRevenue": {
-    "facts": 89,
+    "facts": 93,
     "first_end": "2019-05-03",
-    "last_end": "2026-07-31",
-    "last_filed": "2026-09-08"
+    "last_end": "2026-10-30",
+    "last_filed": "2026-12-08"
    },
    "ContractWithCustomerLiabilityRevenueRecognized": {
-    "facts": 86,
+    "facts": 90,
     "first_end": "2019-02-01",
-    "last_end": "2026-07-31",
-    "last_filed": "2026-09-08"
+    "last_end": "2026-10-30",
+    "last_filed": "2026-12-08"
    }
   },
   "latest_quarter": {
    "fiscal_year": "2027",
-   "fiscal_q": "2",
-   "period_end": "2026-07-31",
+   "fiscal_q": "3",
+   "period_end": "2026-10-30",
    "concept": "Revenues"
   },
   "bad_rows": []
@@ -986,17 +986,17 @@
  "DELL gross_profit": {
   "candidates": {
    "GrossProfit": {
-    "facts": 114,
+    "facts": 118,
     "first_end": "2019-02-01",
-    "last_end": "2026-07-31",
-    "last_filed": "2026-09-08"
+    "last_end": "2026-10-30",
+    "last_filed": "2026-12-08"
    }
   },
   "lookalikes": {},
   "latest_quarter": {
    "fiscal_year": "2027",
-   "fiscal_q": "2",
-   "period_end": "2026-07-31",
+   "fiscal_q": "3",
+   "period_end": "2026-10-30",
    "concept": "GrossProfit"
   },
   "bad_rows": []
