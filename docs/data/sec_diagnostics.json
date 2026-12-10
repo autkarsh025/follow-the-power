@@ -521,10 +521,10 @@
  "NVDA revenue": {
   "candidates": {
    "Revenues": {
-    "facts": 86,
+    "facts": 90,
     "first_end": "2019-04-28",
-    "last_end": "2026-07-26",
-    "last_filed": "2026-08-26"
+    "last_end": "2026-10-25",
+    "last_filed": "2026-12-09"
    },
    "RevenueFromContractWithCustomerExcludingAssessedTax": {
     "facts": 15,
@@ -538,22 +538,22 @@
   },
   "lookalikes": {
    "CostOfRevenue": {
-    "facts": 86,
+    "facts": 90,
     "first_end": "2019-04-28",
-    "last_end": "2026-07-26",
-    "last_filed": "2026-08-26"
+    "last_end": "2026-10-25",
+    "last_filed": "2026-12-09"
    },
    "ContractWithCustomerLiabilityRevenueRecognized": {
-    "facts": 32,
+    "facts": 34,
     "first_end": "2019-01-27",
-    "last_end": "2026-07-26",
-    "last_filed": "2026-08-26"
+    "last_end": "2026-10-25",
+    "last_filed": "2026-12-09"
    }
   },
   "latest_quarter": {
    "fiscal_year": "2027",
-   "fiscal_q": "2",
-   "period_end": "2026-07-26",
+   "fiscal_q": "3",
+   "period_end": "2026-10-25",
    "concept": "Revenues"
   },
   "bad_rows": []
@@ -561,17 +561,17 @@
  "NVDA gross_profit": {
   "candidates": {
    "GrossProfit": {
-    "facts": 98,
+    "facts": 102,
     "first_end": "2019-01-27",
-    "last_end": "2026-07-26",
-    "last_filed": "2026-08-26"
+    "last_end": "2026-10-25",
+    "last_filed": "2026-12-09"
    }
   },
   "lookalikes": {},
   "latest_quarter": {
    "fiscal_year": "2027",
-   "fiscal_q": "2",
-   "period_end": "2026-07-26",
+   "fiscal_q": "3",
+   "period_end": "2026-10-25",
    "concept": "GrossProfit"
   },
   "bad_rows": []
