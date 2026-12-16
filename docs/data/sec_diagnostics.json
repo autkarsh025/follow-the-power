@@ -335,10 +335,10 @@
     "last_filed": "2026-06-22"
    },
    "RevenueFromContractWithCustomerExcludingAssessedTax": {
-    "facts": 92,
+    "facts": 96,
     "first_end": "2019-02-28",
-    "last_end": "2026-08-31",
-    "last_filed": "2026-09-11"
+    "last_end": "2026-11-30",
+    "last_filed": "2026-12-15"
    },
    "SalesRevenueNet": {
     "facts": 0,
@@ -351,16 +351,16 @@
   },
   "lookalikes": {
    "ContractWithCustomerLiabilityRevenueRecognized": {
-    "facts": 58,
+    "facts": 60,
     "first_end": "2019-02-28",
-    "last_end": "2026-08-31",
-    "last_filed": "2026-09-11"
+    "last_end": "2026-11-30",
+    "last_filed": "2026-12-15"
    }
   },
   "latest_quarter": {
    "fiscal_year": "2027",
-   "fiscal_q": "1",
-   "period_end": "2026-08-31",
+   "fiscal_q": "2",
+   "period_end": "2026-11-30",
    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   "bad_rows": []
@@ -368,10 +368,10 @@
  "ORCL capex": {
   "candidates": {
    "PaymentsToAcquirePropertyPlantAndEquipment": {
-    "facts": 64,
+    "facts": 66,
     "first_end": "2019-02-28",
-    "last_end": "2026-08-31",
-    "last_filed": "2026-09-11"
+    "last_end": "2026-11-30",
+    "last_filed": "2026-12-15"
    },
    "PaymentsToAcquireProductiveAssets": {},
    "PaymentsForCapitalImprovements": {},
@@ -380,10 +380,10 @@
   },
   "lookalikes": {
    "PaymentsToAcquireInvestments": {
-    "facts": 64,
+    "facts": 66,
     "first_end": "2019-02-28",
-    "last_end": "2026-08-31",
-    "last_filed": "2026-09-11"
+    "last_end": "2026-11-30",
+    "last_filed": "2026-12-15"
    },
    "PaymentsForRepurchaseOfCommonStock": {
     "facts": 62,
@@ -398,16 +398,22 @@
     "last_filed": "2025-06-18"
    },
    "PaymentsForRestructuring": {
-    "facts": 44,
+    "facts": 45,
     "first_end": "2019-02-28",
-    "last_end": "2026-08-31",
-    "last_filed": "2026-09-11"
+    "last_end": "2026-11-30",
+    "last_filed": "2026-12-15"
+   },
+   "PaymentsForProceedsFromOtherInvestingActivities": {
+    "facts": 2,
+    "first_end": "2025-11-30",
+    "last_end": "2026-11-30",
+    "last_filed": "2026-12-15"
    }
   },
   "latest_quarter": {
    "fiscal_year": "2027",
-   "fiscal_q": "1",
-   "period_end": "2026-08-31",
+   "fiscal_q": "2",
+   "period_end": "2026-11-30",
    "concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   "bad_rows": []
