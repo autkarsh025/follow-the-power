@@ -641,10 +641,10 @@
     "last_filed": null
    },
    "RevenueFromContractWithCustomerExcludingAssessedTax": {
-    "facts": 105,
+    "facts": 108,
     "first_end": "2019-02-03",
-    "last_end": "2026-08-02",
-    "last_filed": "2026-09-10"
+    "last_end": "2026-11-01",
+    "last_filed": "2026-12-16"
    },
    "SalesRevenueNet": {
     "facts": 0,
@@ -657,28 +657,28 @@
   },
   "lookalikes": {
    "CostOfRevenue": {
-    "facts": 93,
+    "facts": 96,
     "first_end": "2019-02-03",
-    "last_end": "2026-08-02",
-    "last_filed": "2026-09-10"
+    "last_end": "2026-11-01",
+    "last_filed": "2026-12-16"
    },
    "ContractWithCustomerLiabilityRevenueRecognized": {
-    "facts": 58,
+    "facts": 60,
     "first_end": "2019-02-03",
-    "last_end": "2026-08-02",
-    "last_filed": "2026-09-10"
+    "last_end": "2026-11-01",
+    "last_filed": "2026-12-16"
    },
    "DisposalGroupIncludingDiscontinuedOperationRevenue": {
-    "facts": 11,
+    "facts": 12,
     "first_end": "2024-02-04",
     "last_end": "2025-11-02",
-    "last_filed": "2025-12-18"
+    "last_filed": "2026-12-16"
    }
   },
   "latest_quarter": {
    "fiscal_year": "2026",
-   "fiscal_q": "3",
-   "period_end": "2026-08-02",
+   "fiscal_q": "4",
+   "period_end": "2026-11-01",
    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   "bad_rows": []
@@ -686,17 +686,17 @@
  "AVGO gross_profit": {
   "candidates": {
    "GrossProfit": {
-    "facts": 105,
+    "facts": 108,
     "first_end": "2019-02-03",
-    "last_end": "2026-08-02",
-    "last_filed": "2026-09-10"
+    "last_end": "2026-11-01",
+    "last_filed": "2026-12-16"
    }
   },
   "lookalikes": {},
   "latest_quarter": {
    "fiscal_year": "2026",
-   "fiscal_q": "3",
-   "period_end": "2026-08-02",
+   "fiscal_q": "4",
+   "period_end": "2026-11-01",
    "concept": "GrossProfit"
   },
   "bad_rows": []
