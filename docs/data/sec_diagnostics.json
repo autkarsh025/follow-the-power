@@ -750,10 +750,10 @@
     "last_filed": null
    },
    "RevenueFromContractWithCustomerExcludingAssessedTax": {
-    "facts": 104,
+    "facts": 106,
     "first_end": "2019-02-28",
-    "last_end": "2026-09-03",
-    "last_filed": "2026-10-09"
+    "last_end": "2026-12-03",
+    "last_filed": "2026-12-18"
    },
    "SalesRevenueNet": {
     "facts": 0,
@@ -773,9 +773,9 @@
    }
   },
   "latest_quarter": {
-   "fiscal_year": "2026",
-   "fiscal_q": "4",
-   "period_end": "2026-09-03",
+   "fiscal_year": "2027",
+   "fiscal_q": "1",
+   "period_end": "2026-12-03",
    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   "bad_rows": []
@@ -783,17 +783,17 @@
  "MU gross_profit": {
   "candidates": {
    "GrossProfit": {
-    "facts": 104,
+    "facts": 106,
     "first_end": "2019-02-28",
-    "last_end": "2026-09-03",
-    "last_filed": "2026-10-09"
+    "last_end": "2026-12-03",
+    "last_filed": "2026-12-18"
    }
   },
   "lookalikes": {},
   "latest_quarter": {
-   "fiscal_year": "2026",
-   "fiscal_q": "4",
-   "period_end": "2026-09-03",
+   "fiscal_year": "2027",
+   "fiscal_q": "1",
+   "period_end": "2026-12-03",
    "concept": "GrossProfit"
   },
   "bad_rows": [
